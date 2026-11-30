@@ -3,8 +3,12 @@
 **Disciplina:** Linguagens Formais e Autômatos (2026.2)  
 **Professor:** Prof. Dr. Leonardo Angelo  
 **Instituição:** Centro Universitário de João Pessoa (UNIPÊ) — Ciência da Computação  
-**Integrante:** Diego Braga Fong  
-
+**Integrantes:** 
+Ana Luiza
+Diego Braga Fong  
+Diego Feitosa
+Lucas Espíndola
+José Kleyton
 ---
 
 ## Sobre o Projeto
