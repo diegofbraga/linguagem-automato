@@ -1,0 +1,170 @@
+[
+  {
+    "palavra": "LSSLLS",
+    "esperado": true,
+    "categoria": "obrigatoria",
+    "justificativa": "Caminho mínimo passando por q01, q11, q21, q22, q23 até F"
+  },
+  {
+    "palavra": "SLSLSL",
+    "esperado": true,
+    "categoria": "obrigatoria",
+    "justificativa": "Caminho mínimo passando por q10, q11, q21, q22, q32 até F"
+  },
+  {
+    "palavra": "LSSLLSNS",
+    "esperado": true,
+    "categoria": "obrigatoria",
+    "justificativa": "Chega em F, sai para o Norte (q23) e retorna ao Sul para F"
+  },
+  {
+    "palavra": "LL",
+    "esperado": false,
+    "categoria": "obrigatoria",
+    "justificativa": "Colide com a parede em (0,2) no segundo comando"
+  },
+  {
+    "palavra": "LSSLLSN",
+    "esperado": false,
+    "categoria": "obrigatoria",
+    "justificativa": "Passa por F, mas termina em q23 (um símbolo a mais)"
+  },
+  {
+    "palavra": "O",
+    "esperado": false,
+    "categoria": "obrigatoria",
+    "justificativa": "Sai da borda esquerda da grade a partir de I (0,0)"
+  },
+  {
+    "palavra": "",
+    "esperado": false,
+    "categoria": "obrigatoria",
+    "justificativa": "Palavra vazia (ε): robô permanece em q00 ≠ F"
+  },
+  {
+    "palavra": "SSLL",
+    "esperado": false,
+    "categoria": "obrigatoria",
+    "justificativa": "Colide com a parede em (2,0) no segundo comando"
+  },
+  {
+    "palavra": "LSSLSL",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Menor caminho alternativo (6 passos): entra por q01 e finaliza por q32"
+  },
+  {
+    "palavra": "SLSLLS",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Menor caminho alternativo (6 passos): entra por q10 e finaliza por q23"
+  },
+  {
+    "palavra": "LOLSSLLS",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Ciclo inicial (vai a q01 e volta a q00) antes de seguir até F"
+  },
+  {
+    "palavra": "SNSLSLSL",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Ciclo vertical inicial (q00 -> q10 -> q00) antes de chegar em F"
+  },
+  {
+    "palavra": "LSSLLNNSSS",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Explora o beco sem saída superior direito (q23 -> q13 -> q03) e retorna até F"
+  },
+  {
+    "palavra": "SLSLSLOL",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Passa por F, recua para Oeste (q32) e retorna para F"
+  },
+  {
+    "palavra": "LSSLLSONSL",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Chega em F, dá a volta completa no quadrado inferior direito e retorna a F"
+  },
+  {
+    "palavra": "LSNOLSSLLS",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Percorre ciclo completo no quadrado superior esquerdo antes de cruzar a ponte"
+  },
+  {
+    "palavra": "SLSNSLSL",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Cruza a ponte q11->q21, recua para q11 e desce novamente rumo a F"
+  },
+  {
+    "palavra": "LSSLLSNNSS",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Passa por F, sobe até q13 no corredor direito e retorna para encerrar em F"
+  },
+  {
+    "palavra": "LSSLL",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Um símbolo a menos que o caminho mínimo: para em q23"
+  },
+  {
+    "palavra": "SLSLS",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Um símbolo a menos que o caminho mínimo: para em q32"
+  },
+  {
+    "palavra": "LSSLLSS",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Um símbolo a mais (S em F): sai pela borda inferior da grade"
+  },
+  {
+    "palavra": "SLSLSLL",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Um símbolo a mais (L em F): sai pela borda direita da grade"
+  },
+  {
+    "palavra": "N",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Sai pela borda superior da grade já no primeiro passo"
+  },
+  {
+    "palavra": "LSSLLNNN",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Sobe além do beco sem saída (0,3) e sai da grade pelo topo"
+  },
+  {
+    "palavra": "LSSLSO",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Atinge a parede em (3,1) ao mover para Oeste a partir de q32"
+  },
+  {
+    "palavra": "lsslls",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Símbolos em minúsculo (fora de Σ = {N, S, L, O}) vão para q_erro"
+  },
+  {
+    "palavra": "LSSXLS",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Símbolo 'X' fora do alfabeto no meio de um caminho válido"
+  },
+  {
+    "palavra": "LSSLLS ",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Espaço em branco ao final (fora de Σ) leva de F para q_erro"
+  }
+]
