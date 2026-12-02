@@ -5,10 +5,10 @@
 **Instituição:** Centro Universitário de João Pessoa (UNIPÊ) — Ciência da Computação  
 **Integrantes:** 
 Ana Luiza
-Diego Braga Fong  
-Diego Feitosa
-Lucas Espíndola
-José Kleyton
+| Diego Braga Fong  
+| Diego Feitosa
+| Lucas Espíndola
+| José Kleyton
 ---
 
 ## Sobre o Projeto
