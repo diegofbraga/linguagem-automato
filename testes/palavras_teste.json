@@ -48,88 +48,64 @@
     "justificativa": "Colide com a parede em (2,0) no segundo comando"
   },
   {
-    "palavra": "LSSLSL",
-    "esperado": true,
-    "categoria": "propria",
-    "justificativa": "Menor caminho alternativo (6 passos): entra por q01 e finaliza por q32"
-  },
-  {
     "palavra": "SLSLLS",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Menor caminho alternativo (6 passos): entra por q10 e finaliza por q23"
+    "justificativa": "Menor caminho alternativo (6 passos): passa por q10 e q23"
+  },
+  {
+    "palavra": "LSSLSL",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Menor caminho alternativo (6 passos): passa por q01 e q32"
   },
   {
     "palavra": "LOLSSLLS",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Ciclo inicial (vai a q01 e volta a q00) antes de seguir até F"
+    "justificativa": "Ciclo horizontal (L-O) no início: q00 -> q01 -> q00, depois segue até F"
   },
   {
     "palavra": "SNSLSLSL",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Ciclo vertical inicial (q00 -> q10 -> q00) antes de chegar em F"
+    "justificativa": "Ciclo vertical (S-N) no início: q00 -> q10 -> q00, depois segue até F"
+  },
+  {
+    "palavra": "LSNOSLSLSL",
+    "esperado": true,
+    "categoria": "propria",
+    "justificativa": "Vai até q11 por q01, volta a q00 pelo mesmo caminho e entra de novo no quadrante pelo outro lado (q10) antes de seguir até F"
   },
   {
     "palavra": "LSSLLNNSSS",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Explora o beco sem saída superior direito (q23 -> q13 -> q03) e retorna até F"
+    "justificativa": "Vai até o fundo do beco sem saída (q23 -> q13 -> q03) e volta até F"
   },
   {
-    "palavra": "SLSLSLOL",
+    "palavra": "LSSLLSOL",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Passa por F, recua para Oeste (q32) e retorna para F"
+    "justificativa": "Passa por F, sai para oeste (q32) e volta para F"
   },
   {
-    "palavra": "LSSLLSONSL",
+    "palavra": "SLSLSLNOSL",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Chega em F, dá a volta completa no quadrado inferior direito e retorna a F"
+    "justificativa": "Passa por F e dá a volta completa no quadrado inferior direito: q33 -> q23 -> q22 -> q32 -> q33"
   },
   {
-    "palavra": "LSNOLSSLLS",
+    "palavra": "LSSLLOLS",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Percorre ciclo completo no quadrado superior esquerdo antes de cruzar a ponte"
+    "justificativa": "Vai e volta entre q23 e q22 antes de descer para F"
   },
   {
-    "palavra": "SLSNSLSL",
+    "palavra": "LSSNSLSL",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Cruza a ponte q11->q21, recua para q11 e desce novamente rumo a F"
-  },
-  {
-    "palavra": "LSSLLSNNSS",
-    "esperado": true,
-    "categoria": "propria",
-    "justificativa": "Passa por F, sobe até q13 no corredor direito e retorna para encerrar em F"
-  },
-  {
-    "palavra": "LSSLL",
-    "esperado": false,
-    "categoria": "propria",
-    "justificativa": "Um símbolo a menos que o caminho mínimo: para em q23"
-  },
-  {
-    "palavra": "SLSLS",
-    "esperado": false,
-    "categoria": "propria",
-    "justificativa": "Um símbolo a menos que o caminho mínimo: para em q32"
-  },
-  {
-    "palavra": "LSSLLSS",
-    "esperado": false,
-    "categoria": "propria",
-    "justificativa": "Um símbolo a mais (S em F): sai pela borda inferior da grade"
-  },
-  {
-    "palavra": "SLSLSLL",
-    "esperado": false,
-    "categoria": "propria",
-    "justificativa": "Um símbolo a mais (L em F): sai pela borda direita da grade"
+    "justificativa": "Recua na ponte central (q21 -> q11 -> q21) e depois chega em F"
   },
   {
     "palavra": "N",
@@ -138,33 +114,57 @@
     "justificativa": "Sai pela borda superior da grade já no primeiro passo"
   },
   {
-    "palavra": "LSSLLNNN",
+    "palavra": "LSSLL",
     "esperado": false,
     "categoria": "propria",
-    "justificativa": "Sobe além do beco sem saída (0,3) e sai da grade pelo topo"
+    "justificativa": "Um símbolo a menos que o caminho mínimo: termina em q23 (não final)"
   },
   {
-    "palavra": "LSSLSO",
+    "palavra": "LSSLLSS",
     "esperado": false,
     "categoria": "propria",
-    "justificativa": "Atinge a parede em (3,1) ao mover para Oeste a partir de q32"
+    "justificativa": "Um símbolo a mais: S em F sai pela borda inferior"
   },
   {
-    "palavra": "lsslls",
+    "palavra": "LSSLLSL",
     "esperado": false,
     "categoria": "propria",
-    "justificativa": "Símbolos em minúsculo (fora de Σ = {N, S, L, O}) vão para q_erro"
+    "justificativa": "Um símbolo a mais: L em F sai pela borda direita"
+  },
+  {
+    "palavra": "LSL",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Colide com a parede (1,2) ao mover para leste a partir de q11"
+  },
+  {
+    "palavra": "LSSS",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Colide com a parede (3,1) ao mover para sul a partir de q21"
+  },
+  {
+    "palavra": "LSSLLNN",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Trajeto válido sem colisões, mas termina no beco q03 (não final)"
+  },
+  {
+    "palavra": "LSSLLSO",
+    "esperado": false,
+    "categoria": "propria",
+    "justificativa": "Passa por F, mas termina em q32 (não final)"
   },
   {
     "palavra": "LSSXLS",
     "esperado": false,
     "categoria": "propria",
-    "justificativa": "Símbolo 'X' fora do alfabeto no meio de um caminho válido"
+    "justificativa": "Símbolo 'X' fora do alfabeto no meio de um caminho válido vai para q_erro"
   },
   {
-    "palavra": "LSSLLS ",
+    "palavra": "lsslls",
     "esperado": false,
     "categoria": "propria",
-    "justificativa": "Espaço em branco ao final (fora de Σ) leva de F para q_erro"
+    "justificativa": "Letras minúsculas estão fora de Σ = {N, S, L, O} e vão para q_erro"
   }
 ]

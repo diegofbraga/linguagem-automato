@@ -48,6 +48,8 @@ GRUPO_TEMA11_ROBO_LABIRINTO/
 ## Requisitos
 
 - **Python 3.8+** (usa apenas a biblioteca padrão, nenhuma instalação via `pip` é necessária).
+- Rode os comandos a partir da pasta raiz do projeto (onde está este README).
+- **No Windows**, troque `python3` por `python` (ou `py`) em todos os comandos abaixo.
 
 ---
 
@@ -66,6 +68,8 @@ python3 src/automato_labirinto.py
 ```
 
 Digite sequências de comandos (ex.: `LSSLLS`, `SLSLSL`, pressione Enter vazio para testar `ε`, ou digite `sair` para encerrar).
+
+> **Atenção:** a entrada é lida exatamente como digitada. Letras minúsculas e espaços (inclusive um espaço no fim da linha) estão fora de Σ = {N, S, L, O} e levam ao estado poço `q_erro`, então a palavra é rejeitada. Isso é proposital (ver relatório, seção 7).
 
 ### 3. Testar palavras diretamente via linha de comando
 

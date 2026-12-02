@@ -74,6 +74,38 @@ DELTA: Dict[str, Dict[str, str]] = {
 }
 
 
+def validar_definicao() -> None:
+    """
+    Confere se a 5-tupla é consistente antes de executar qualquer palavra:
+    Q0 e F estão em Q, todo estado de Q tem linha na tabela DELTA,
+    a função de transição é total (todo símbolo de SIGMA definido) e
+    todo destino pertence a Q. Evita erro de digitação ao alterar a tabela.
+    """
+    erros: List[str] = []
+    if Q0 not in Q:
+        erros.append(f"Estado inicial {Q0} não pertence a Q")
+    for f in F:
+        if f not in Q:
+            erros.append(f"Estado final {f} não pertence a Q")
+    for estado in Q:
+        if estado not in DELTA:
+            erros.append(f"Estado {estado} sem linha na tabela DELTA")
+            continue
+        for simbolo in SIGMA:
+            if simbolo not in DELTA[estado]:
+                erros.append(f"DELTA({estado}, {simbolo}) não definida")
+            elif DELTA[estado][simbolo] not in Q:
+                erros.append(f"DELTA({estado}, {simbolo}) = {DELTA[estado][simbolo]} não pertence a Q")
+    for estado in DELTA:
+        if estado not in Q:
+            erros.append(f"Estado {estado} está em DELTA mas não em Q")
+    if erros:
+        raise ValueError("Definição do AFD inconsistente:\n  " + "\n  ".join(erros))
+
+
+validar_definicao()
+
+
 def executar_automato(palavra: str) -> Tuple[bool, List[str], List[Tuple[str, str, str]]]:
     """
     Processa a palavra símbolo por símbolo no AFD.
