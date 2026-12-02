@@ -4,7 +4,7 @@
 **Professor:** Prof. Dr. Leonardo Angelo  
 **Instituição:** Centro Universitário de João Pessoa (UNIPÊ) — Ciência da Computação  
 **Integrantes:** 
-Ana Luiza
+Ana Luiza Brandão
 | Diego Braga Fong  
 | Diego Feitosa
 | Lucas Espíndola
