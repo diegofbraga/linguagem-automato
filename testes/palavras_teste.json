@@ -72,10 +72,10 @@
     "justificativa": "Ciclo vertical (S-N) no início: q00 -> q10 -> q00, depois segue até F"
   },
   {
-    "palavra": "LSNOSLSLSL",
+    "palavra": "LSONSLSLSL",
     "esperado": true,
     "categoria": "propria",
-    "justificativa": "Vai até q11 por q01, volta a q00 pelo mesmo caminho e entra de novo no quadrante pelo outro lado (q10) antes de seguir até F"
+    "justificativa": "Volta completa no quadrante inicial: q00 -> q01 -> q11 -> q10 -> q00, depois segue até F"
   },
   {
     "palavra": "LSSLLNNSSS",
